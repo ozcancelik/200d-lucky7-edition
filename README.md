@@ -14,6 +14,12 @@ and plays the clips back in the camera.
 
 **[Download](../../releases)** · [Install](#install) · [Use](#use) · [Build](#build) · [How it works](doc/200D.md) · [Support](#support)
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Y3x0GTRPl7w"><img src="https://img.youtube.com/vi/Y3x0GTRPl7w/maxresdefault.jpg" alt="Video: Canon 200D / SL2 shooting 5.7K RAW" width="80%"></a>
+  <br>
+  <a href="https://www.youtube.com/watch?v=Y3x0GTRPl7w"><b>▶ Watch it on YouTube: Canon 200D / SL2 shooting 5.7K RAW</b></a>
+</p>
+
 ## Features
 
 Compared with the [Magic Lantern code for the 200D](https://github.com/reticulatedpines/magiclantern_simplified) that this
