@@ -1,0 +1,16 @@
+# build results
+build/
+/out/
+__pycache__/
+*.pyc
+
+# private: ROM and RAM dumps are Canon code, never publish them
+/dump/
+/ghidra/
+ROM*.BIN
+RAM*.BIN
+
+# clips and system files
+*.MLV
+*.MOV
+.DS_Store
